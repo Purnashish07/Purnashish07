@@ -30,27 +30,22 @@ I enjoy working across programming, software development, databases, and emergin
 
 Rather than limiting myself to one domain, I believe in understanding how different technologies connect to build better solutions.
 
+02 / THE WAY I THINK
 
-<!-- ======================================= -->
-<!-- 01 / THE WAY I THINK -->
-<!-- ======================================= -->
-
-<h2 align="left">⚡ 01 / THE WAY I THINK</h2>
-
-<h3 align="left">Curiosity drives me. Building defines me.</h3>
+<h3 align="center">Curiosity drives me. Building defines me.</h3>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 THINK
+🧠 THINK
 
 Strengthening problem-solving skills through Data Structures, Algorithms and logical thinking.
 
 </td>
 <td width="50%" valign="top">
 
-### 💻 BUILD
+💻 BUILD
 
 Creating practical applications using programming languages and modern web technologies.
 
@@ -59,14 +54,14 @@ Creating practical applications using programming languages and modern web techn
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 EXPLORE
+🤖 EXPLORE
 
 Exploring Artificial Intelligence, intelligent systems and emerging technologies.
 
 </td>
 <td width="50%" valign="top">
 
-### 🚀 EVOLVE
+🚀 EVOLVE
 
 Learning through experimentation, projects, collaboration and continuous improvement.
 
@@ -75,60 +70,48 @@ Learning through experimentation, projects, collaboration and continuous improve
 </table>
 
 <p align="center">
-  <i>"Don't just learn technology. Understand it, build it, and make it useful."</i>
+<i>"Don't just learn technology. Understand it, build it, and make it useful."</i>
 </p>
 
----
+03 / TECHNOLOGY ARSENAL
 
-<!-- ======================================= -->
-<!-- 02 / TECHNOLOGY ARSENAL -->
-<!-- ======================================= -->
+<p align="center">
+<i>Tools, languages and concepts I use to turn ideas into reality.</i>
+</p>
 
-<h2 align="left">🛠️ 02 / TECHNOLOGY ARSENAL</h2>
+◈ Programming Languages
 
 <p align="left">
-  <i>Tools, languages and concepts I use to turn ideas into reality.</i>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python&theme=dark" />
 </p>
 
-### ◈ Programming Languages
+◈ Computer Science & Problem Solving
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python&theme=dark" />
+<img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-0B1220?style=for-the-badge&logo=leetcode&logoColor=FFA116" />
+<img src="https://img.shields.io/badge/DBMS-0B1220?style=for-the-badge&logo=databricks&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/SQL-0B1220?style=for-the-badge&logo=mysql&logoColor=4479A1" />
 </p>
 
-### ◈ Computer Science & Problem Solving
+◈ Web Development
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-0B1220?style=for-the-badge&logo=leetcode&logoColor=FFA116" />
-  <img src="https://img.shields.io/badge/DBMS-0B1220?style=for-the-badge&logo=databricks&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/SQL-0B1220?style=for-the-badge&logo=mysql&logoColor=4479A1" />
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
 </p>
 
-### ◈ Web Development
+◈ Tools & Deployment
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vercel&theme=dark" />
 </p>
 
-### ◈ Tools & Deployment
+04 / SELECTED ENGINEERING PROJECTS
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vercel&theme=dark" />
+<i>A collection of ideas, experiments and applications built around real-world problems.</i>
 </p>
 
----
-
-<!-- ======================================= -->
-<!-- 03 / SELECTED ENGINEERING PROJECTS -->
-<!-- ======================================= -->
-
-<h2 align="left">🚀 03 / SELECTED ENGINEERING PROJECTS</h2>
-
-<p align="left">
-  <i>A collection of ideas, experiments and applications built around real-world problems.</i>
-</p>
-
-<h3>🤖 AI & INTELLIGENT SYSTEMS</h3>
+🤖 AI & INTELLIGENT SYSTEMS
 
 <table>
 <tr>
@@ -140,7 +123,7 @@ Predictive vehicle health intelligence and maintenance platform.
 
 <img src="https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=3776AB" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Purnashish07/AutoGuard-AI-Real-Time-Vehicle-Health-Intelligence-Predictive-Maintenance-Platform">↗ Explore Repository</a>
 
@@ -153,7 +136,7 @@ Personalized learning and skill-gap identification AI agent.
 
 <img src="https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&logo=typescript&logoColor=3178C6" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Purnashish07/EduPath-Personalized-Learning-Skill-Gap-AI-Agent">↗ Explore Repository</a>
 
@@ -168,7 +151,7 @@ An AI-driven prediction and analytics project.
 
 <img src="https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=3776AB" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Purnashish07/AquaPredict_AI">↗ Explore Repository</a>
 
@@ -181,7 +164,7 @@ Exploring AI-powered skill assessment and validation.
 
 <img src="https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=3776AB" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Purnashish07/SkillProofAI">↗ Explore Repository</a>
 
@@ -196,7 +179,7 @@ An AI-based application exploring value-oriented solutions.
 
 <img src="https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=3776AB" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Purnashish07/ReValue-AI">↗ Explore Repository</a>
 
@@ -209,7 +192,7 @@ A second-brain graph memory agent.
 
 <img src="https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=3776AB" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Purnashish07/Sathi---Your-Second-Brain-Graph-Memory-Agent">↗ Explore Repository</a>
 
@@ -224,7 +207,7 @@ An AI-powered application and experimentation project.
 
 <img src="https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&logo=typescript&logoColor=3178C6" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Purnashish07/ReflectAI">↗ Explore Repository</a>
 
@@ -233,9 +216,9 @@ An AI-powered application and experimentation project.
 
 <h3>More AI Experiments</h3>
 
-Continuously exploring new intelligent systems and AI applications.
+Continuously exploring intelligent systems and new AI applications.
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Purnashish07?tab=repositories">↗ View All Projects</a>
 
@@ -243,7 +226,7 @@ Continuously exploring new intelligent systems and AI applications.
 </tr>
 </table>
 
-<h3>🛡️ SECURITY & DEVELOPER TOOLS</h3>
+🛡️ SECURITY & DEVELOPER TOOLS
 
 <table>
 <tr>
@@ -255,7 +238,7 @@ A Python-based automated web security analysis project.
 
 <img src="https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=3776AB" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Purnashish07/automated-web-security-scanner">↗ Explore Repository</a>
 
@@ -268,7 +251,7 @@ An AI-powered MCP agent exploring developer workflows.
 
 <img src="https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&logo=typescript&logoColor=3178C6" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Purnashish07/commitpilot-ai-mcp-agent">↗ Explore Repository</a>
 
@@ -283,7 +266,7 @@ A TypeScript-based form-focused web application.
 
 <img src="https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&logo=typescript&logoColor=3178C6" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Purnashish07/Form-Bridge-2.0">↗ Explore Repository</a>
 
@@ -294,7 +277,7 @@ A TypeScript-based form-focused web application.
 
 Exploring automation, security concepts and developer productivity.
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Purnashish07?tab=repositories">↗ View All Projects</a>
 
@@ -302,7 +285,7 @@ Exploring automation, security concepts and developer productivity.
 </tr>
 </table>
 
-<h3>⚙️ FULL-STACK & REAL-WORLD APPLICATIONS</h3>
+⚙️ FULL-STACK & REAL-WORLD APPLICATIONS
 
 <table>
 <tr>
@@ -310,24 +293,24 @@ Exploring automation, security concepts and developer productivity.
 
 <h3>ProjectPilot</h3>
 
-A full-stack internship project developed during the Innoventers program.
+A full-stack project developed during the Innoventers internship.
 
 <img src="https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&logo=typescript&logoColor=3178C6" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Purnashish07/Innoventers-fullstack-internship-week-7-12-projectpilot">↗ Explore Repository</a>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>Medical Report Analyzer</h3>
+<h3>Intelligent Medical Report Analyzer</h3>
 
 An intelligent medical document analysis project.
 
 <img src="https://img.shields.io/badge/HTML-0B1220?style=flat-square&logo=html5&logoColor=E34F26" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Purnashish07/Intelligent-medical-report-analyzer">↗ Explore Repository</a>
 
@@ -342,7 +325,7 @@ An on-demand home salon booking platform featuring service catalogs, bookings, s
 
 <img src="https://img.shields.io/badge/HTML-0B1220?style=flat-square&logo=html5&logoColor=E34F26" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Purnashish07/Pune-Home-Salon-Service-Platform">↗ Explore Repository</a>
 
@@ -355,7 +338,7 @@ A JavaScript-based hackathon project focused on interview workflows.
 
 <img src="https://img.shields.io/badge/JavaScript-0B1220?style=flat-square&logo=javascript&logoColor=F7DF1E" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Purnashish07/Hackathon-Project---The-Interview-Agent">↗ Explore Repository</a>
 
@@ -370,7 +353,7 @@ A JavaScript-based application project.
 
 <img src="https://img.shields.io/badge/JavaScript-0B1220?style=flat-square&logo=javascript&logoColor=F7DF1E" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Purnashish07/Gram-vaani">↗ Explore Repository</a>
 
@@ -381,7 +364,7 @@ A JavaScript-based application project.
 
 More experiments and applications from my development journey.
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Purnashish07?tab=repositories">↗ Explore All Repositories</a>
 
@@ -390,21 +373,12 @@ More experiments and applications from my development journey.
 </table>
 
 <p align="center">
-  <a href="https://github.com/Purnashish07?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-38BDF8?style=for-the-badge&logo=github&logoColor=020617" />
-  </a>
+<a href="https://github.com/Purnashish07?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-38BDF8?style=for-the-badge&logo=github&logoColor=020617" />
+</a>
 </p>
 
----
-
-<p align="center">
-  <b>BUILD WITH PURPOSE. THINK BEYOND LIMITS.</b>
-</p>
-
-More experiments and builds:
-Explore all my repositories →
-
-04 / GITHUB ACTIVITY
+05 / GITHUB ACTIVITY
 
 <p align="center">
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Purnashish07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1" />
@@ -419,18 +393,18 @@ Explore all my repositories →
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Purnashish07&bg_color=020617&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&hide_border=true" width="100%" />
 </p>
 
-05 / CURRENT MINDSET
+06 / CURRENT MINDSET
 text
-> Learning       : Always ON
-> Problem Solving: In Progress
-> Building       : Every Opportunity
-> Exploring      : New Technologies
-> Improving      : Every Single Day
+> Learning        : Always ON
+> Problem Solving : In Progress
+> Building        : Every Opportunity
+> Exploring       : New Technologies
+> Improving       : Every Single Day
 
 
 I believe consistency beats intensity, curiosity drives innovation, and the best way to understand something is to build it.
 
-06 / CONNECT & COLLABORATE
+07 / CONNECT & COLLABORATE
 
 <p align="center">
 <a href="https://github.com/Purnashish07">
@@ -450,4 +424,12 @@ Open to meaningful collaborations, innovative projects, and opportunities to lea
 
 <p align="center">
 <b>Have an idea? Let's turn it into something real. 🚀</b>
+</p>
+
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:164E63,50:0F172A,100:020617&height=110&section=footer" width="100%" />
+</p>
+
+<p align="center">
+<sub>BUILD WITH PURPOSE. THINK BEYOND LIMITS.</sub>
 </p>

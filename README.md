@@ -30,61 +30,376 @@ I enjoy working across programming, software development, databases, and emergin
 
 Rather than limiting myself to one domain, I believe in understanding how different technologies connect to build better solutions.
 
-My approach:
 
-🧠 Strengthen problem-solving through DSA.
-💻 Build practical applications with programming and web technologies.
-🤖 Explore AI-powered applications and intelligent systems.
-🗄️ Understand databases and software fundamentals.
-🚀 Learn through experimentation, projects, and collaboration.
-"Don't just learn technology. Understand it, build with it, and make it useful."
-02 / TECHNOLOGY ARSENAL
+<!-- ======================================= -->
+<!-- 01 / THE WAY I THINK -->
+<!-- ======================================= -->
+
+<h2 align="left">⚡ 01 / THE WAY I THINK</h2>
+
+<h3 align="left">Curiosity drives me. Building defines me.</h3>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 THINK
+
+Strengthening problem-solving skills through Data Structures, Algorithms and logical thinking.
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 BUILD
+
+Creating practical applications using programming languages and modern web technologies.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 EXPLORE
+
+Exploring Artificial Intelligence, intelligent systems and emerging technologies.
+
+</td>
+<td width="50%" valign="top">
+
+### 🚀 EVOLVE
+
+Learning through experimentation, projects, collaboration and continuous improvement.
+
+</td>
+</tr>
+</table>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,js,mysql,git,github,vercel&theme=dark&perline=6" />
+  <i>"Don't just learn technology. Understand it, build it, and make it useful."</i>
 </p>
 
-Programming & Problem Solving
+---
 
-C C++ Java Python
+<!-- ======================================= -->
+<!-- 02 / TECHNOLOGY ARSENAL -->
+<!-- ======================================= -->
 
-Computer Science Fundamentals
+<h2 align="left">🛠️ 02 / TECHNOLOGY ARSENAL</h2>
 
-Data Structures & Algorithms DBMS SQL
+<p align="left">
+  <i>Tools, languages and concepts I use to turn ideas into reality.</i>
+</p>
 
-Web Technologies
+### ◈ Programming Languages
 
-HTML CSS JavaScript
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python&theme=dark" />
+</p>
 
-Tools & Platforms
+### ◈ Computer Science & Problem Solving
 
-Git GitHub Vercel
+<p align="left">
+  <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-0B1220?style=for-the-badge&logo=leetcode&logoColor=FFA116" />
+  <img src="https://img.shields.io/badge/DBMS-0B1220?style=for-the-badge&logo=databricks&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/SQL-0B1220?style=for-the-badge&logo=mysql&logoColor=4479A1" />
+</p>
 
-03 / SELECTED ENGINEERING PROJECTS
+### ◈ Web Development
 
-A selection of projects exploring AI, automation, software engineering, and real-world problem solving.
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+</p>
 
-🤖 AI & Intelligent Systems
-Project	What it explores
-AutoGuard AI	Vehicle health intelligence & predictive maintenance
-EduPath	Personalized learning & skill-gap AI agent
-AquaPredict AI	AI-driven prediction project
-SkillProofAI	AI and skill validation
-ReValue AI	AI-based value-oriented solution
-Sathi	Graph-memory second-brain agent
-ReflectAI	AI-powered application
-🛡️ Security & Developer Tools
-Project	What it explores
-Automated Web Security Scanner	Automated web security analysis
-CommitPilot AI	AI-powered MCP agent
-Form Bridge 2.0	Form-focused web application
-⚙️ Full Stack & Real-World Applications
-Project	What it explores
-ProjectPilot	Full-stack internship project
-Gram-vaani	JavaScript-based application
-Medical Report Analyzer	Intelligent document analysis
-Pune Home Salon	On-demand home salon booking platform
-Interview Agent	Interview-focused AI project
+### ◈ Tools & Deployment
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vercel&theme=dark" />
+</p>
+
+---
+
+<!-- ======================================= -->
+<!-- 03 / SELECTED ENGINEERING PROJECTS -->
+<!-- ======================================= -->
+
+<h2 align="left">🚀 03 / SELECTED ENGINEERING PROJECTS</h2>
+
+<p align="left">
+  <i>A collection of ideas, experiments and applications built around real-world problems.</i>
+</p>
+
+<h3>🤖 AI & INTELLIGENT SYSTEMS</h3>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>AutoGuard AI</h3>
+
+Predictive vehicle health intelligence and maintenance platform.
+
+<img src="https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=3776AB" />
+
+<br/>
+
+<a href="https://github.com/Purnashish07/AutoGuard-AI-Real-Time-Vehicle-Health-Intelligence-Predictive-Maintenance-Platform">↗ Explore Repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>EduPath</h3>
+
+Personalized learning and skill-gap identification AI agent.
+
+<img src="https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&logo=typescript&logoColor=3178C6" />
+
+<br/>
+
+<a href="https://github.com/Purnashish07/EduPath-Personalized-Learning-Skill-Gap-AI-Agent">↗ Explore Repository</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>AquaPredict AI</h3>
+
+An AI-driven prediction and analytics project.
+
+<img src="https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=3776AB" />
+
+<br/>
+
+<a href="https://github.com/Purnashish07/AquaPredict_AI">↗ Explore Repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>SkillProofAI</h3>
+
+Exploring AI-powered skill assessment and validation.
+
+<img src="https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=3776AB" />
+
+<br/>
+
+<a href="https://github.com/Purnashish07/SkillProofAI">↗ Explore Repository</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>ReValue AI</h3>
+
+An AI-based application exploring value-oriented solutions.
+
+<img src="https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=3776AB" />
+
+<br/>
+
+<a href="https://github.com/Purnashish07/ReValue-AI">↗ Explore Repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>Sathi</h3>
+
+A second-brain graph memory agent.
+
+<img src="https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=3776AB" />
+
+<br/>
+
+<a href="https://github.com/Purnashish07/Sathi---Your-Second-Brain-Graph-Memory-Agent">↗ Explore Repository</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>ReflectAI</h3>
+
+An AI-powered application and experimentation project.
+
+<img src="https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&logo=typescript&logoColor=3178C6" />
+
+<br/>
+
+<a href="https://github.com/Purnashish07/ReflectAI">↗ Explore Repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>More AI Experiments</h3>
+
+Continuously exploring new intelligent systems and AI applications.
+
+<br/>
+
+<a href="https://github.com/Purnashish07?tab=repositories">↗ View All Projects</a>
+
+</td>
+</tr>
+</table>
+
+<h3>🛡️ SECURITY & DEVELOPER TOOLS</h3>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>Automated Web Security Scanner</h3>
+
+A Python-based automated web security analysis project.
+
+<img src="https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=3776AB" />
+
+<br/>
+
+<a href="https://github.com/Purnashish07/automated-web-security-scanner">↗ Explore Repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>CommitPilot AI</h3>
+
+An AI-powered MCP agent exploring developer workflows.
+
+<img src="https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&logo=typescript&logoColor=3178C6" />
+
+<br/>
+
+<a href="https://github.com/Purnashish07/commitpilot-ai-mcp-agent">↗ Explore Repository</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>Form Bridge 2.0</h3>
+
+A TypeScript-based form-focused web application.
+
+<img src="https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&logo=typescript&logoColor=3178C6" />
+
+<br/>
+
+<a href="https://github.com/Purnashish07/Form-Bridge-2.0">↗ Explore Repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>Developer Experiments</h3>
+
+Exploring automation, security concepts and developer productivity.
+
+<br/>
+
+<a href="https://github.com/Purnashish07?tab=repositories">↗ View All Projects</a>
+
+</td>
+</tr>
+</table>
+
+<h3>⚙️ FULL-STACK & REAL-WORLD APPLICATIONS</h3>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>ProjectPilot</h3>
+
+A full-stack internship project developed during the Innoventers program.
+
+<img src="https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&logo=typescript&logoColor=3178C6" />
+
+<br/>
+
+<a href="https://github.com/Purnashish07/Innoventers-fullstack-internship-week-7-12-projectpilot">↗ Explore Repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>Medical Report Analyzer</h3>
+
+An intelligent medical document analysis project.
+
+<img src="https://img.shields.io/badge/HTML-0B1220?style=flat-square&logo=html5&logoColor=E34F26" />
+
+<br/>
+
+<a href="https://github.com/Purnashish07/Intelligent-medical-report-analyzer">↗ Explore Repository</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>Pune Home Salon</h3>
+
+An on-demand home salon booking platform featuring service catalogs, bookings, stylist management and payments.
+
+<img src="https://img.shields.io/badge/HTML-0B1220?style=flat-square&logo=html5&logoColor=E34F26" />
+
+<br/>
+
+<a href="https://github.com/Purnashish07/Pune-Home-Salon-Service-Platform">↗ Explore Repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>Hackathon Interview Agent</h3>
+
+A JavaScript-based hackathon project focused on interview workflows.
+
+<img src="https://img.shields.io/badge/JavaScript-0B1220?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+
+<br/>
+
+<a href="https://github.com/Purnashish07/Hackathon-Project---The-Interview-Agent">↗ Explore Repository</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>Gram-vaani</h3>
+
+A JavaScript-based application project.
+
+<img src="https://img.shields.io/badge/JavaScript-0B1220?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+
+<br/>
+
+<a href="https://github.com/Purnashish07/Gram-vaani">↗ Explore Repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>More Full-Stack Builds</h3>
+
+More experiments and applications from my development journey.
+
+<br/>
+
+<a href="https://github.com/Purnashish07?tab=repositories">↗ Explore All Repositories</a>
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/Purnashish07?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-38BDF8?style=for-the-badge&logo=github&logoColor=020617" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>BUILD WITH PURPOSE. THINK BEYOND LIMITS.</b>
+</p>
 
 More experiments and builds:
 Explore all my repositories →

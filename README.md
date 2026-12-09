@@ -20,15 +20,57 @@
 <img src="https://img.shields.io/badge/Open%20to-Learning%20%26%20Collaboration-0F172A?style=for-the-badge&logo=rocket&logoColor=38BDF8" />
 </p>
 
-01 / THE DEVELOPER
 
-Hey! I'm Purnashish 👋
+<!-- ======================================= -->
+<!-- 01 / THE DEVELOPER -->
+<!-- ======================================= -->
 
-I'm a Student & Aspiring Developer passionate about exploring technology, solving problems, and creating applications that deliver meaningful value.
+<h2 align="left">01 / THE DEVELOPER</h2>
 
-I enjoy working across programming, software development, databases, and emerging AI technologies.
+<h3 align="left">Hey, I'm Purnashish Atroliya 👋</h3>
 
-Rather than limiting myself to one domain, I believe in understanding how different technologies connect to build better solutions.
+<p align="left">
+  A Student & Aspiring Developer driven by curiosity about Artificial Intelligence, Machine Learning, Web Development, and Software Engineering.
+</p>
+
+<p align="left">
+  I enjoy transforming concepts into functional applications, tackling logical challenges through Data Structures & Algorithms, and discovering innovative ways to solve real-world problems with technology.
+</p>
+
+<h3 align="left">💻 TECHNICAL EXPERTISE</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css,mysql&theme=dark" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-0B1220?style=for-the-badge&logo=leetcode&logoColor=FFA116" />
+  <img src="https://img.shields.io/badge/DBMS-0B1220?style=for-the-badge&logo=databricks&logoColor=38BDF8" />
+</p>
+
+<h3 align="left">🔍 AREAS OF INTEREST</h3>
+
+<p align="left">
+  🤖 Artificial Intelligence & Machine Learning<br/>
+  🌐 Modern Web Technologies<br/>
+  💻 Software Architecture & Development<br/>
+  🧩 Algorithmic Thinking & Problem Solving
+</p>
+
+<h3 align="left">🚀 OPEN TO OPPORTUNITIES</h3>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Internships-0F172A?style=flat-square&logo=handshake&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Software%20Development-0F172A?style=flat-square&logo=code&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/AI%2FML%20Projects-0F172A?style=flat-square&logo=openai&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Collaboration-0F172A?style=flat-square&logo=github&logoColor=38BDF8" />
+</p>
+
+<p align="left">
+  My focus is on sharpening technical fundamentals, gaining practical experience, and contributing to meaningful software projects.
+</p>
+
+---
 
 02 / THE WAY I THINK
 

@@ -119,19 +119,20 @@ I believe consistency beats intensity, curiosity drives innovation, and the best
 
 <p align="center">
 <a href="https://github.com/Purnashish07">
-<img src="https://img.shields.io/badge/GitHub-Purnashish07-020617?style=for-the-badge&logo=github&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/GitHub-Purnashish07-020617?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/purnashish-atroliya-33781936b/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:purnashishatroliya0116@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 </p>
 
 <p align="center">
-Interested in collaborating on interesting projects, exploring new technologies, and learning from fellow developers.
+Open to meaningful collaborations, innovative projects, and opportunities to learn and grow together.
 </p>
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:164E63,50:0F172A,100:020617&height=110&section=footer" width="100%" />
-</p>
-
-<p align="center">
-<b>BUILD WITH PURPOSE. THINK BEYOND LIMITS.</b><br/>
-<sub>Thanks for visiting my digital workspace. ✨</sub>
+<b>Have an idea? Let's turn it into something real. 🚀</b>
 </p>

@@ -25,7 +25,7 @@
 <!-- 01 / THE DEVELOPER -->
 <!-- ======================================= -->
 
-<h2 align="left">01 / THE DEVELOPER</h2>
+<h2 align="left">01 / ABOUT ME</h2>
 
 <h3 align="left">Hey, I'm Purnashish Atroliya 👋</h3>
 

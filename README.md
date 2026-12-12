@@ -1,8 +1,8 @@
 
 <!--
 ╔══════════════════════════════════════════════════════════╗
-║             PURNASHISH // DEVELOPER NEXUS                ║
-║        PERSONAL ENGINEERING COMMAND CENTER              ║
+║              PURNASHISH // DIGITAL UNIVERSE              ║
+║           PERSONAL ENGINEERING COMMAND CENTER            ║
 ╚══════════════════════════════════════════════════════════╝
 -->
 
@@ -27,7 +27,7 @@
 <img src="https://img.shields.io/badge/LINKEDIN-LET'S%20CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://purnashish-portfolio-53is.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-ENTER%20THE%20NEXUS-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/PORTFOLIO-ENTER%20THE%20UNIVERSE-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
 <br/><br/>
@@ -41,7 +41,7 @@
 
 <div align="center">
 
-# ◈ DEVELOPER NEXUS
+# ◈ THE DIGITAL UNIVERSE
 
 **A mind that explores. An engineer who builds. A developer who evolves.**
 
@@ -49,7 +49,7 @@
 
 </div>
 
-## 01 // THE HUMAN BEHIND THE CODE
+## 01 // BEHIND THE INTERFACE
 
 Hey! I'm **Purnashish Atroliya** — an aspiring AI Engineer and Full Stack Developer, currently pursuing B.Tech with graduation planned for 2027.
 
@@ -75,7 +75,7 @@ developer:
     - Scalable Web Applications
 ```
 
-## 02 // DEVELOPER DNA
+## 02 // THE ENGINEERING PHILOSOPHY
 
 <div align="center">
 
@@ -91,7 +91,7 @@ developer:
 
 > "Don't just build what technology can do. Build what technology should do."
 
-## 03 // TECHNOLOGY CONSTELLATION
+## 03 // THE TECH ECOSYSTEM
 
 ### `01` Programming Languages
 
@@ -128,7 +128,7 @@ developer:
 
 ---
 
-## 04 // SYSTEM ARCHITECTURE
+## 04 // BLUEPRINT OF INNOVATION
 
 **How I approach building a software product:**
 
@@ -155,7 +155,7 @@ flowchart TD
 
 ---
 
-## 05 // PROJECT COMMAND CENTER
+## 05 // THE BUILD VAULT
 
 <div align="center">
 
@@ -165,7 +165,7 @@ flowchart TD
 
 </div>
 
-### ◈ AI & INTELLIGENT APPLICATIONS
+### ◈ INTELLIGENCE LAB
 
 <table>
 <tr>
@@ -230,7 +230,7 @@ AI application and experimentation project.
 </tr>
 </table>
 
-### ◈ AGENTIC AI & DEVELOPER INTELLIGENCE
+### ◈ AUTONOMOUS SYSTEMS LAB
 
 <table>
 <tr>
@@ -255,7 +255,7 @@ AI-powered developer workflow assistant built with React, TypeScript, Python, Fa
 </tr>
 </table>
 
-### ◈ CYBERSECURITY & SOFTWARE SECURITY
+### ◈ THE SECURITY DIVISION
 
 <table>
 <tr>
@@ -271,7 +271,7 @@ A project focused on automated web security scanning.
 </tr>
 </table>
 
-### ◈ FULL STACK & REAL-WORLD APPLICATIONS
+### ◈ DIGITAL PRODUCT ENGINEERING
 
 <table>
 <tr>
@@ -348,7 +348,7 @@ My personal website showcasing my technical journey and work.
 
 ---
 
-## 06 // ACHIEVEMENT LOG
+## 06 // MILESTONES & RECOGNITION
 
 ```text
 ┌─────────────────────────────────────────────────────────┐
@@ -378,11 +378,11 @@ My personal website showcasing my technical journey and work.
 
 ---
 
-## 07 // GITHUB TELEMETRY
+## 07 // ENGINEERING ACTIVITY
 
 <div align="center">
 
-### ◈ CONTRIBUTION INTELLIGENCE
+### ◈ CODE CONTRIBUTION MATRIX
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Purnashish07&show_icons=true&hide_border=true&bg_color=080B16&title_color=38BDF8&icon_color=A78BFA&text_color=E2E8F0&rank_icon=github" />
 
@@ -390,13 +390,13 @@ My personal website showcasing my technical journey and work.
 
 <br/><br/>
 
-### ◈ STREAK MONITOR
+### ◈ CONSISTENCY TRACKER
 
 <img width="75%" src="https://streak-stats.demolab.com?user=Purnashish07&hide_border=true&background=080B16&ring=38BDF8&fire=A78BFA&currStreakLabel=38BDF8&sideLabels=E2E8F0&dates=94A3B8" />
 
 <br/><br/>
 
-### ◈ CONTRIBUTION ACTIVITY
+### ◈ DEVELOPMENT TIMELINE
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Purnashish07&bg_color=080B16&color=38BDF8&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" />
 
@@ -404,7 +404,7 @@ My personal website showcasing my technical journey and work.
 
 ---
 
-## 08 // CURRENT MISSION
+## 08 // ACTIVE RESEARCH & MISSIONS
 
 <div align="center">
 
@@ -438,7 +438,7 @@ me = Developer()
 
 ---
 
-## 09 // CONNECT TO THE NEXUS
+## 09 // OPEN A CONNECTION
 
 <div align="center">
 

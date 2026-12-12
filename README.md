@@ -1,6 +1,6 @@
 
 <!--
-  PURNA.OS — ENGINEERING INTELLIGENCE
+  PURNASHISH — ENGINEERING INTELLIGENCE
   GitHub Profile README
   Owner: Purnashish Atroliya
 -->

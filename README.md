@@ -1,28 +1,12 @@
 # ⚡ PURNASHISH | ENGINEERING THE NEXT
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=venom&height=230&color=0:020617,45:1E1B4B,100:164E63&text=PURNASHISH&fontColor=38BDF8&fontSize=58&fontAlignY=43&desc=AI%20ENGINEERING%20%7C%20FULL%20STACK%20DEVELOPMENT%20%7C%20INNOVATION&descAlignY=65&descColor=CBD5E1&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=230\&color=0:020617,45:1E1B4B,100:164E63\&text=PURNASHISH\&fontColor=38BDF8\&fontSize=58\&fontAlignY=43\&desc=AI%20ENGINEERING%20%7C%20FULL%20STACK%20DEVELOPMENT%20%7C%20INNOVATION\&descAlignY=65\&descColor=CBD5E1\&animation=fadeIn)" width="100%" />
-\</p>
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=venom&height=230&color=0:020617,45:1E1B4B,100:164E63&text=PURNASHISH&fontColor=38BDF8&fontSize=58&fontAlignY=43&desc=AI%20ENGINEERING%20%7C%20FULL%20STACK%20DEVELOPMENT%20%7C%20INNOVATION&descAlignY=65&descColor=CBD5E1&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=230\&color=0:020617,45:1E1B4B,100:164E63\&text=PURNASHISH\&fontColor=38BDF8\&fontSize=58\&fontAlignY=43\&desc=AI%20ENGINEERING%20%7C%20FULL%20STACK%20DEVELOPMENT%20%7C%20INNOVATION\&descAlignY=65\&descColor=CBD5E1\&animation=fadeIn)" width="100%" /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=800&lines=AI+Engineer+%7C+Full+Stack+Developer;Building+Intelligent+Systems+%26+AI+Agents;Turning+Complex+Ideas+Into+Real+Products;Engineering+Solutions+That+Matter;Learn.+Build.+Innovate.+Evolve](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=18\&duration=2800\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=800\&lines=AI+Engineer+%7C+Full+Stack+Developer;Building+Intelligent+Systems+%26+AI+Agents;Turning+Complex+Ideas+Into+Real+Products;Engineering+Solutions+That+Matter;Learn.+Build.+Innovate.+Evolve)." />
-\</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=800&lines=AI+Engineer+%7C+Full+Stack+Developer;Building+Intelligent+Systems+%26+AI+Agents;Turning+Complex+Ideas+Into+Real+Products;Engineering+Solutions+That+Matter;Learn.+Build.+Innovate.+Evolve](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=18\&duration=2800\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=800\&lines=AI+Engineer+%7C+Full+Stack+Developer;Building+Intelligent+Systems+%26+AI+Agents;Turning+Complex+Ideas+Into+Real+Products;Engineering+Solutions+That+Matter;Learn.+Build.+Innovate.+Evolve)" /> \</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Purnashish07](https://github.com/Purnashish07)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Purnashish07-020617?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Purnashish07-020617?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/purnashish-atroliya-33781936b/](https://www.linkedin.com/in/purnashish-atroliya-33781936b/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Focus-AI%20%26%20Software%20Engineering-4C1D95?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Focus-AI%20%26%20Software%20Engineering-4C1D95?style=for-the-badge\&logo=openai\&logoColor=white)" />
-\</p>
+\<p align="center">   \<a href="[https://github.com/Purnashish07](https://github.com/Purnashish07)">     \<img src="[https://img.shields.io/badge/GitHub-Purnashish07-020617?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Purnashish07-020617?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/purnashish-atroliya-33781936b/](https://www.linkedin.com/in/purnashish-atroliya-33781936b/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<img src="[https://img.shields.io/badge/Focus-AI%20%26%20Software%20Engineering-4C1D95?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Focus-AI%20%26%20Software%20Engineering-4C1D95?style=for-the-badge\&logo=openai\&logoColor=white)" /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Purnashish07&style=for-the-badge&color=0F172A&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Purnashish07\&style=for-the-badge\&color=0F172A\&label=PROFILE+VIEWS)" />
-&#x20; \<img src="[https://img.shields.io/github/followers/Purnashish07?style=for-the-badge&color=0F172A&labelColor=020617&logo=github](https://img.shields.io/github/followers/Purnashish07?style=for-the-badge\&color=0F172A\&labelColor=020617\&logo=github)" />
-&#x20; \<img src="[https://img.shields.io/github/stars/Purnashish07?style=for-the-badge&color=0F172A&labelColor=020617&logo=github](https://img.shields.io/github/stars/Purnashish07?style=for-the-badge\&color=0F172A\&labelColor=020617\&logo=github)" />
-\</p>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Purnashish07&style=for-the-badge&color=0F172A&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Purnashish07\&style=for-the-badge\&color=0F172A\&label=PROFILE+VIEWS)" />   \<img src="[https://img.shields.io/github/followers/Purnashish07?style=for-the-badge&color=0F172A&labelColor=020617&logo=github](https://img.shields.io/github/followers/Purnashish07?style=for-the-badge\&color=0F172A\&labelColor=020617\&logo=github)" />   \<img src="[https://img.shields.io/github/stars/Purnashish07?style=for-the-badge&color=0F172A&labelColor=020617&logo=github](https://img.shields.io/github/stars/Purnashish07?style=for-the-badge\&color=0F172A\&labelColor=020617\&logo=github)" /> \</p>
 
 ---
 
@@ -52,43 +36,48 @@ I enjoy taking ideas beyond theory — designing solutions, developing functiona
 ## 🧠 MY ENGINEERING MINDSET
 
 \<table>
-\<tr>
-\<td width="50%" valign="top">
+&#x20; \<tr>
+&#x20;   \<td width="50%" valign="top">
 
 ### 🧠 THINK
 
 Understanding problems through logical reasoning, algorithms and structured thinking.
 
-\</td>
-\<td width="50%" valign="top">
+```
+</td>
+<td width="50%" valign="top">
+```
 
 ### ⚙️ ENGINEER
 
 Designing practical software solutions with clean architecture and purposeful development.
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+```
+</td>
+```
+
+&#x20; \</tr>   \<tr>     \<td width="50%" valign="top">
 
 ### 🤖 INNOVATE
 
 Experimenting with AI, intelligent agents, automation and emerging technologies.
 
-\</td>
-\<td width="50%" valign="top">
+```
+</td>
+<td width="50%" valign="top">
+```
 
 ### 🚀 EVOLVE
 
 Learning continuously through projects, hackathons, experimentation and collaboration.
 
-\</td>
-\</tr>
-\</table>
+```
+</td>
+```
 
-\<p align="center">
-&#x20; \<i>"Ideas are everywhere. Engineering turns them into reality."\</i>
-\</p>
+&#x20; \</tr> \</table>
+
+\<p align="center">   \<i>"Ideas are everywhere. Engineering turns them into reality."\</i> \</p>
 
 ---
 
@@ -102,51 +91,31 @@ Learning continuously through projects, hackathons, experimentation and collabor
 
 ### ◈ Web Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite\&theme=dark)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite\&theme=dark)" /> \</p>
 
 ### ◈ AI & Intelligent Systems
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Artificial%20Intelligence-111827?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Artificial%20Intelligence-111827?style=for-the-badge\&logo=openai\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Machine%20Learning-111827?style=for-the-badge&logo=scikitlearn&logoColor=F7931E](https://img.shields.io/badge/Machine%20Learning-111827?style=for-the-badge\&logo=scikitlearn\&logoColor=F7931E)" />
-&#x20; \<img src="[https://img.shields.io/badge/Agentic%20AI-111827?style=for-the-badge&logo=probot&logoColor=38BDF8](https://img.shields.io/badge/Agentic%20AI-111827?style=for-the-badge\&logo=probot\&logoColor=38BDF8)" />
-&#x20; \<img src="[https://img.shields.io/badge/Model%20Context%20Protocol-111827?style=for-the-badge&logo=anthropic&logoColor=white](https://img.shields.io/badge/Model%20Context%20Protocol-111827?style=for-the-badge\&logo=anthropic\&logoColor=white)" />
-\</p>
+\<p>   \<img src="[https://img.shields.io/badge/Artificial%20Intelligence-111827?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Artificial%20Intelligence-111827?style=for-the-badge\&logo=openai\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Machine%20Learning-111827?style=for-the-badge&logo=scikitlearn&logoColor=F7931E](https://img.shields.io/badge/Machine%20Learning-111827?style=for-the-badge\&logo=scikitlearn\&logoColor=F7931E)" />   \<img src="[https://img.shields.io/badge/Agentic%20AI-111827?style=for-the-badge&logo=probot&logoColor=38BDF8](https://img.shields.io/badge/Agentic%20AI-111827?style=for-the-badge\&logo=probot\&logoColor=38BDF8)" />   \<img src="[https://img.shields.io/badge/Model%20Context%20Protocol-111827?style=for-the-badge&logo=anthropic&logoColor=white](https://img.shields.io/badge/Model%20Context%20Protocol-111827?style=for-the-badge\&logo=anthropic\&logoColor=white)" /> \</p>
 
 ### ◈ Databases & Computer Science
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,sqlite&theme=dark](https://skillicons.dev/icons?i=mysql,postgres,sqlite\&theme=dark)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,postgres,sqlite&theme=dark](https://skillicons.dev/icons?i=mysql,postgres,sqlite\&theme=dark)" /> \</p>
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-0B1220?style=for-the-badge&logo=leetcode&logoColor=FFA116](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-0B1220?style=for-the-badge\&logo=leetcode\&logoColor=FFA116)" />
-&#x20; \<img src="[https://img.shields.io/badge/DBMS-0B1220?style=for-the-badge&logo=databricks&logoColor=38BDF8](https://img.shields.io/badge/DBMS-0B1220?style=for-the-badge\&logo=databricks\&logoColor=38BDF8)" />
-&#x20; \<img src="[https://img.shields.io/badge/Operating%20Systems-0B1220?style=for-the-badge&logo=linux&logoColor=FCC624](https://img.shields.io/badge/Operating%20Systems-0B1220?style=for-the-badge\&logo=linux\&logoColor=FCC624)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQL-0B1220?style=for-the-badge&logo=mysql&logoColor=4479A1](https://img.shields.io/badge/SQL-0B1220?style=for-the-badge\&logo=mysql\&logoColor=4479A1)" />
-\</p>
+\<p>   \<img src="[https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-0B1220?style=for-the-badge&logo=leetcode&logoColor=FFA116](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-0B1220?style=for-the-badge\&logo=leetcode\&logoColor=FFA116)" />   \<img src="[https://img.shields.io/badge/DBMS-0B1220?style=for-the-badge&logo=databricks&logoColor=38BDF8](https://img.shields.io/badge/DBMS-0B1220?style=for-the-badge\&logo=databricks\&logoColor=38BDF8)" />   \<img src="[https://img.shields.io/badge/Operating%20Systems-0B1220?style=for-the-badge&logo=linux&logoColor=FCC624](https://img.shields.io/badge/Operating%20Systems-0B1220?style=for-the-badge\&logo=linux\&logoColor=FCC624)" />   \<img src="[https://img.shields.io/badge/SQL-0B1220?style=for-the-badge&logo=mysql&logoColor=4479A1](https://img.shields.io/badge/SQL-0B1220?style=for-the-badge\&logo=mysql\&logoColor=4479A1)" /> \</p>
 
 ### ◈ Tools & Deployment
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,vercel,docker,postman&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,vercel,docker,postman\&theme=dark)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,vercel,docker,postman&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,vercel,docker,postman\&theme=dark)" /> \</p>
 
 ---
 
 ## 🚀 ENGINEERING PORTFOLIO
 
-\<p align="center">
-&#x20; \<i>15 public project repositories showcasing my journey across AI, intelligent systems, cybersecurity and software development.\</i>
-\</p>
+\<p align="center">   \<i>15 public project repositories showcasing my journey across AI, intelligent systems, cybersecurity and software development.\</i> \</p>
 
 ### 🤖 01 — AI & INTELLIGENT SYSTEMS
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+\<table>   \<tr>     \<td width="50%" valign="top">
 
 ### 🚗 AutoGuard AI
 
@@ -156,8 +125,10 @@ Predictive vehicle health intelligence and maintenance platform.
 
 [↗ Explore Repository](https://github.com/Purnashish07/AutoGuard-AI-Real-Time-Vehicle-Health-Intelligence-Predictive-Maintenance-Platform)
 
-\</td>
-\<td width="50%" valign="top">
+```
+</td>
+<td width="50%" valign="top">
+```
 
 ### 🎓 EduPath
 
@@ -167,10 +138,11 @@ Personalized learning and skill-gap identification AI agent.
 
 [↗ Explore Repository](https://github.com/Purnashish07/EduPath-Personalized-Learning-Skill-Gap-AI-Agent)
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+```
+</td>
+```
+
+&#x20; \</tr>   \<tr>     \<td width="50%" valign="top">
 
 ### 🌊 AquaPredict AI
 
@@ -180,8 +152,10 @@ AI-driven prediction and analytics application.
 
 [↗ Explore Repository](https://github.com/Purnashish07/AquaPredict_AI)
 
-\</td>
-\<td width="50%" valign="top">
+```
+</td>
+<td width="50%" valign="top">
+```
 
 ### 🏆 SkillProofAI
 
@@ -191,10 +165,13 @@ Exploring AI-powered skill assessment and validation.
 
 [↗ Explore Repository](https://github.com/Purnashish07/SkillProofAI)
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+```
+</td>
+```
+
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td width="50%" valign="top">
 
 ### 💡 ReValue AI
 
@@ -204,8 +181,10 @@ AI-based application exploring value-oriented solutions.
 
 [↗ Explore Repository](https://github.com/Purnashish07/ReValue-AI)
 
-\</td>
-\<td width="50%" valign="top">
+```
+</td>
+<td width="50%" valign="top">
+```
 
 ### 🪞 ReflectAI
 
@@ -215,15 +194,15 @@ AI-powered application and experimentation project.
 
 [↗ Explore Repository](https://github.com/Purnashish07/ReflectAI)
 
-\</td>
-\</tr>
-\</table>
+```
+</td>
+```
+
+&#x20; \</tr> \</table>
 
 ### 🧠 02 — AGENTIC AI & DEVELOPER INTELLIGENCE
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+\<table>   \<tr>     \<td width="50%" valign="top">
 
 ### 🧠 Sathi — Your Second Brain
 
@@ -233,8 +212,10 @@ A graph-memory-based AI agent exploring persistent context and intelligent knowl
 
 [↗ Explore Repository](https://github.com/Purnashish07/Sathi---Your-Second-Brain-Graph-Memory-Agent)
 
-\</td>
-\<td width="50%" valign="top">
+```
+</td>
+<td width="50%" valign="top">
+```
 
 ### ⚡ CommitPilot AI
 
@@ -244,15 +225,15 @@ An AI-powered MCP agent for intelligent developer workflows and commit-related a
 
 [↗ Explore Repository](https://github.com/Purnashish07/commitpilot-ai-mcp-agent)
 
-\</td>
-\</tr>
-\</table>
+```
+</td>
+```
+
+&#x20; \</tr> \</table>
 
 ### 🛡️ 03 — CYBERSECURITY & SECURITY ENGINEERING
 
-\<table>
-\<tr>
-\<td valign="top">
+\<table>   \<tr>     \<td valign="top">
 
 ### 🔐 Automated Web Security Scanner
 
@@ -262,15 +243,16 @@ A Python-based automated web security analysis and scanning project.
 
 [↗ Explore Repository](https://github.com/Purnashish07/automated-web-security-scanner)
 
-\</td>
-\</tr>
+```
+</td>
+```
+
+&#x20; \</tr>
 \</table>
 
 ### 🌐 04 — FULL STACK & REAL-WORLD APPLICATIONS
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+\<table>   \<tr>     \<td width="50%" valign="top">
 
 ### 🩺 Intelligent Medical Report Analyzer
 
@@ -280,8 +262,10 @@ An intelligent medical document analysis application.
 
 [↗ Explore Repository](https://github.com/Purnashish07/Intelligent-medical-report-analyzer)
 
-\</td>
-\<td width="50%" valign="top">
+```
+</td>
+<td width="50%" valign="top">
+```
 
 ### 🌸 Pune Home Salon
 
@@ -291,10 +275,11 @@ An on-demand home salon booking platform with service catalogs, bookings, stylis
 
 [↗ Explore Repository](https://github.com/Purnashish07/Pune-Home-Salon-Service-Platform)
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+```
+</td>
+```
+
+&#x20; \</tr>   \<tr>     \<td width="50%" valign="top">
 
 ### 🔗 Form Bridge 2.0
 
@@ -304,8 +289,10 @@ A TypeScript-based form-focused web application.
 
 [↗ Explore Repository](https://github.com/Purnashish07/Form-Bridge-2.0)
 
-\</td>
-\<td width="50%" valign="top">
+```
+</td>
+<td width="50%" valign="top">
+```
 
 ### 🎙️ Hackathon Interview Agent
 
@@ -315,10 +302,11 @@ A JavaScript-based application focused on interview workflows.
 
 [↗ Explore Repository](https://github.com/Purnashish07/Hackathon-Project---The-Interview-Agent)
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+```
+</td>
+```
+
+&#x20; \</tr>   \<tr>     \<td width="50%" valign="top">
 
 ### 🌍 Gram-vaani
 
@@ -328,8 +316,10 @@ A JavaScript-based application project.
 
 [↗ Explore Repository](https://github.com/Purnashish07/Gram-vaani)
 
-\</td>
-\<td width="50%" valign="top">
+```
+</td>
+<td width="50%" valign="top">
+```
 
 ### 💻 Personal Developer Portfolio
 
@@ -341,9 +331,11 @@ My personal portfolio showcasing my projects, technical journey and developer id
 
 [↗ View Live Portfolio](https://purnashish-portfolio-53is.vercel.app/)
 
-\</td>
-\</tr>
-\</table>
+```
+</td>
+```
+
+&#x20; \</tr> \</table>
 
 ---
 
